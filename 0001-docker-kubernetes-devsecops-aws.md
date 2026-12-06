@@ -1,34 +1,77 @@
-# **Docker & Kubernetes — From Fundamentals to Production-Grade DevSecOps on AWS**
+# **Docker & Kubernetes Engineering with DevSecOps on AWS**
+
+## **From Fundamentals to Production-Grade Implementation**
+
+**Learn. Build. Deploy. Secure. Automate. Monitor. Troubleshoot.**
+
+**50 Hours | 25 Modules | Beginner to Advanced | End-to-End Microservices Project**
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 # **1. Course Overview**
 
+This course provides a structured learning journey from foundational DevOps concepts to advanced Docker, Kubernetes and DevSecOps implementation on AWS Cloud.
+
+The curriculum follows a **fundamentals-first, application-driven and production-oriented approach**, where each technology is introduced through basic concepts, architecture, practical implementation, security best practices and troubleshooting.
+
+Throughout the course, **Google Online Boutique** will be used as the common microservices application, ensuring continuity from containerization to automated Kubernetes deployment and production operations.
+
 | Parameter                       | Details                               |
 | ------------------------------- | ------------------------------------- |
+| Training Academy                | Vyomanant Academy                     |
 | Total Duration                  | 50 Hours                              |
 | Session Duration                | 2 Hours                               |
 | Total Sessions                  | 25                                    |
+| Total Modules                   | 25                                    |
 | Training Level                  | Absolute Beginner to Advanced         |
-| Training Methodology            | Theory + Hands-On Labs                |
+| Training Methodology            | Theory + Practical Implementation     |
 | Cloud Platform                  | AWS Cloud                             |
+| Operating System                | Ubuntu Linux                          |
 | Common Application              | Google Online Boutique                |
+| Version Control                 | Git & GitHub                          |
+| Container Platform              | Docker                                |
+| Container Registry              | Docker Hub                            |
 | Primary Kubernetes Platform     | kOps                                  |
 | Alternative Kubernetes Platform | Amazon EKS                            |
-| Container Registry              | Docker Hub                            |
-| CI/CD Platform                  | GitHub Actions                        |
-| Security Tools                  | Gitleaks, SonarQube, Snyk, Trivy      |
-| Monitoring Tools                | Prometheus, Grafana, Alertmanager     |
 | Package Management              | Helm                                  |
+| CI/CD Platform                  | GitHub Actions                        |
+| Security Tools                  | Gitleaks, SonarQube, Snyk and Trivy   |
+| Monitoring Tools                | Prometheus, Grafana and Alertmanager  |
 | Project Strategy                | Continuous Application Implementation |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-# **2. Revised Course Module Distribution**
+# **2. Course Prerequisites**
+
+No prior experience with Linux, Docker, Kubernetes or DevSecOps is required.
+
+## **Technical Requirements**
+
+- Laptop or desktop with internet connectivity
+- Basic computer operating knowledge
+- Web browser
+- Visual Studio Code
+- SSH client or terminal
+- AWS account with appropriate permissions
+- GitHub account
+- Docker Hub account
+- Snyk account
+
+## **Training Environment**
+
+- AWS EC2-based Ubuntu Linux server
+- Kubernetes cluster using kOps
+- Preconfigured SonarQube environment
+- Google Online Boutique application source code
+- Compatible versions of infrastructure and DevSecOps tools
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **3. Course Module Distribution**
 
 | Module | Module Title                                                    | Hours        |
 | ------ | --------------------------------------------------------------- | ------------ |
-| 01     | AWS Cloud Fundamentals & Environment Setup                      | 2            |
+| 01     | Introduction, DevOps Roadmap & AWS Cloud Fundamentals           | 2            |
 | 02     | Linux Fundamentals & Essential Administration                   | 2            |
 | 03     | Networking Fundamentals for DevOps                              | 2            |
 | 04     | Git & GitHub Fundamentals                                       | 2            |
@@ -57,27 +100,27 @@
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-# **3. Detailed Module-Wise Table of Contents**
+# **4. Detailed Module-Wise Table of Contents**
 
-# **Module 01 — Introduction and RoadMap, AWS Cloud Fundamentals & Environment Setup**
+# **Module 01 — Introduction, DevOps Roadmap & AWS Cloud Fundamentals**
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Introduction & Roadmap**
 
-- Introduction to cloud computing
+- Introduction to DevOps, DevSecOps and cloud-native technologies
+- Understanding the course roadmap and technology stack
+- Understanding the continuous application implementation approach
+
+## **AWS Cloud Fundamentals**
+
 - On-premises infrastructure versus cloud infrastructure
-- Cloud service models — IaaS, PaaS and SaaS
-- Introduction to AWS Cloud
-- AWS regions and availability zones
-- Understanding AWS Management Console
-- EC2 instances, AMIs and instance types
+- Introduction to AWS, regions and availability zones
+- Understanding EC2, AMIs and instance types
 - Introduction to VPC, subnets and security groups
-- Introduction to IAM users, roles and policies
-- SSH keys and remote server access
-- AWS pricing, budgets and cost awareness
+- IAM fundamentals, SSH access and AWS cost awareness
 
-**Module Deliverable:** AWS-based Linux learning environment.
+**Module Deliverable:** AWS-based Linux training environment.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -85,22 +128,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Linux Fundamentals**
 
-- Introduction to Linux and Linux distributions
-- Understanding terminal and shell
+- Introduction to Linux, distributions, terminal and shell
 - Linux filesystem hierarchy
 - File and directory management
-- Users, groups and permissions
-- Root user and sudo privileges
-- Linux package management
+- Users, groups, permissions and sudo privileges
+
+## **Essential Linux Administration**
+
+- Package management
 - Processes and services
 - CPU, memory and disk utilization
-- Environment variables
-- Linux logs and basic troubleshooting
-- Introduction to shell scripting
+- Environment variables, system logs and basic troubleshooting
 
-**Module Deliverable:** Ability to independently operate a Linux server.
+**Module Deliverable:** Ability to perform essential Linux server operations.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -108,24 +150,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Networking Fundamentals**
 
-- Introduction to computer networking
-- Client-server architecture
-- IP addresses and subnet fundamentals
-- Public versus private IP addresses
-- MAC addresses and network interfaces
-- TCP/IP and OSI model overview
-- TCP versus UDP
-- Ports and sockets
+- Introduction to networking and client-server architecture
+- IP addresses, subnets and public versus private IP addresses
+- TCP, UDP and port numbers
 - DNS and hostname resolution
-- HTTP, HTTPS and TLS
-- Routing, gateways and NAT
-- Firewalls and AWS security groups
-- Introduction to load balancing
-- Network connectivity troubleshooting
 
-**Module Deliverable:** Understanding application communication and network troubleshooting.
+## **Application Networking**
+
+- HTTP, HTTPS and TLS fundamentals
+- Routing, gateways and NAT fundamentals
+- Firewalls, security groups and load balancers
+- Network connectivity and troubleshooting commands
+
+**Module Deliverable:** Understanding application communication and essential network troubleshooting.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -133,23 +172,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Git Fundamentals**
 
-- Introduction to version control systems
-- Centralized versus distributed version control
-- Git architecture and workflow
+- Introduction to version control and Git
 - Working directory, staging area and repository
 - Git commits and commit history
 - Branching and merging
-- Local versus remote repositories
-- Introduction to GitHub
-- GitHub authentication
-- Pull requests and merge conflicts
-- Branch protection and collaboration practices
-- `.gitignore` and sensitive file management
-- Introduction to secret detection using Gitleaks
 
-**Module Deliverable:** Version-controlled application repository with a basic collaborative workflow.
+## **GitHub & Repository Collaboration**
+
+- Remote repositories and GitHub authentication
+- Clone, push, pull and pull requests
+- Merge conflicts, branch protection and `.gitignore`
+- Introduction to sensitive information and secret detection using Gitleaks
+
+**Module Deliverable:** Version-controlled application repository with a basic collaboration and secret detection workflow.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -157,25 +194,23 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **YAML & JSON Fundamentals**
 
-- Introduction to application configuration files
+- Introduction to YAML and JSON
+- Purpose of YAML and JSON in DevOps
 - YAML syntax, indentation and data types
 - Key-value pairs, lists and nested objects
-- JSON fundamentals
-- YAML versus JSON
-- Environment variables and application configuration
-- Imperative versus declarative configuration
-- Introduction to application development lifecycle
-- Monolithic versus microservices architectures
-- Frontend, backend and data storage
-- REST APIs and gRPC fundamentals
-- Stateless versus stateful applications
-- Application build and runtime dependencies
-- Understanding Google Online Boutique architecture
-- Introduction to application testing, code quality and dependency security
+- JSON syntax, objects and arrays
+- YAML versus JSON and configuration validation
 
-**Module Deliverable:** Understanding the application and its configuration before containerization.
+## **Monolithic vs Microservices Architecture**
+
+- Understanding monolithic and microservices architectures
+- Advantages, limitations and use cases
+- Microservices communication and dependencies
+- Introduction to Google Online Boutique architecture
+
+**Module Deliverable:** Understanding configuration formats and microservices architecture before starting containerization.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -183,23 +218,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Containerization Fundamentals**
 
 - Traditional application deployment challenges
 - Physical servers versus virtual machines versus containers
-- Introduction to containerization
-- Benefits and limitations of containers
-- Docker architecture
-- Docker Client and Docker Daemon
-- Docker images and containers
-- Container registries
-- Introduction to OCI and containerd
-- Container lifecycle
-- Interactive and detached containers
-- Container inspection and logs
-- Port publishing fundamentals
+- Introduction to containerization, benefits and limitations
 
-**Module Deliverable:** First application microservice running as a Docker container.
+## **Docker Fundamentals**
+
+- Docker architecture and components
+- Docker images, containers and registries
+- Docker container lifecycle
+- Interactive and detached containers
+- Container inspection, logs and port publishing
+
+**Module Deliverable:** First Online Boutique microservice running as a Docker container.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -207,24 +240,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Docker Images & Dockerfiles**
 
-- Understanding Docker images
-- Image layers and build context
+- Docker image layers and build context
 - Introduction to Dockerfiles
-- Dockerfile instructions
-- FROM, RUN, COPY, WORKDIR and EXPOSE
-- CMD versus ENTRYPOINT
-- ENV, ARG and USER
-- Docker build cache
-- Introduction to `.dockerignore`
-- Image naming, tagging and versioning
-- Introduction to Docker Hub
-- Public versus private repositories
-- Registry authentication and access tokens
-- Image tags versus image digests
+- FROM, RUN, COPY, WORKDIR and EXPOSE instructions
+- CMD, ENTRYPOINT, ENV, ARG and USER instructions
+- Docker build cache and `.dockerignore`
 
-**Module Deliverable:** Custom application images published to Docker Hub.
+## **Docker Hub**
+
+- Introduction to container registries and Docker Hub
+- Public and private repositories, authentication and access tokens
+- Image naming, tagging, versioning and digests
+
+**Module Deliverable:** Custom application images built and published to Docker Hub.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -232,21 +262,19 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Docker Networking**
 
 - Introduction to Docker networking
 - Default bridge and user-defined bridge networks
-- Host and none networking
-- Container IP addresses
 - Container DNS and service discovery
-- Inter-container communication
-- Port publishing and network isolation
+- Inter-container communication, port publishing and network isolation
+
+## **Docker Storage**
+
 - Container writable layers
 - Ephemeral versus persistent data
-- Docker volumes
-- Bind mounts and tmpfs
-- Volume lifecycle
-- Data persistence and backup considerations
+- Docker volumes and bind mounts
+- Volume lifecycle and data persistence
 
 **Module Deliverable:** Connected application services with persistent storage.
 
@@ -256,20 +284,19 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Docker Compose Fundamentals**
 
 - Challenges of managing multiple containers
 - Introduction to Docker Compose
-- Docker Compose architecture and workflow
 - Understanding Compose YAML structure
 - Services, networks and volumes
-- Environment variables and configuration files
-- Service dependencies
-- Container health checks
-- Restart policies
-- Compose lifecycle management
-- Multi-container application troubleshooting
-- Docker Compose limitations in production environments
+
+## **Multi-Container Application Management**
+
+- Environment variables and service dependencies
+- Health checks and restart policies
+- Docker Compose lifecycle management
+- Application verification and troubleshooting
 
 **Module Deliverable:** Complete Online Boutique application running using Docker Compose.
 
@@ -279,25 +306,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Docker Security & Optimization**
 
-- Docker security fundamentals
-- Container isolation and security boundaries
+- Container security fundamentals and isolation
 - Multi-stage Docker builds
-- Minimal base images
-- Non-root container execution
-- Linux capabilities
-- Read-only container filesystems
-- CPU and memory restrictions
-- Secure handling of build-time and runtime secrets
-- Understanding CVEs and container vulnerabilities
-- Introduction to Aqua Trivy
-- Image vulnerability scanning
-- Software Bill of Materials — SBOM
-- Docker production best practices
-- Container failure diagnosis and recovery
+- Minimal base images and non-root container execution
+- Container resource restrictions and secure secret handling
 
-**Module Deliverable:** Optimized, hardened and security-scanned application images.
+## **Container Vulnerability Scanning**
+
+- Understanding CVEs and container vulnerabilities
+- Introduction to Trivy
+- Image vulnerability scanning and report interpretation
+- Vulnerability remediation and container troubleshooting
+
+**Module Deliverable:** Optimized, hardened and vulnerability-scanned application image.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -305,26 +328,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Kubernetes Fundamentals**
 
-- Limitations of standalone Docker environments
-- Introduction to container orchestration
-- Why Kubernetes is required
-- Kubernetes architecture
+- Limitations of standalone container environments
+- Introduction to container orchestration and Kubernetes
+- Kubernetes architecture and cluster components
 - Control plane and worker nodes
+
+## **Kubernetes Components & Operations**
+
 - API Server, etcd, Scheduler and Controller Manager
 - Kubelet, kube-proxy and container runtime
-- Kubernetes networking model
-- Introduction to CNI, CSI and CRI
-- Kubernetes objects and API resources
-- Desired state and reconciliation
-- Imperative versus declarative management
-- Kubernetes manifests
-- Introduction to kubectl
-- Self-managed versus managed Kubernetes
-- Introduction to kOps and Amazon EKS
+- Kubernetes objects, desired state and reconciliation
+- Declarative manifests and introduction to kubectl
 
-**Module Deliverable:** Kubernetes architecture understanding and administration environment.
+**Module Deliverable:** Kubernetes architecture understanding and a prepared administration environment.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -332,27 +350,23 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Kubernetes Cluster Provisioning Using kOps**
 
-- Introduction to kOps
-- kOps architecture and cluster lifecycle
-- AWS infrastructure requirements
-- IAM permissions and instance roles
-- S3 state storage
-- Cluster DNS and networking
-- Kubernetes node sizing
+- Introduction to kOps and cluster lifecycle
+- AWS infrastructure and IAM requirements
+- S3 state storage and cluster networking
 - Control plane and worker node configuration
-- Public versus private cluster topology
-- Multi-AZ and high-availability architecture
-- kubeconfig and cluster contexts
-- Cluster validation
-- Introduction to Amazon EKS
+- kubeconfig, contexts and cluster validation
+
+## **Amazon EKS Fundamentals**
+
+- Introduction to managed Kubernetes
 - EKS control plane and managed node groups
-- kOps versus EKS responsibilities and costs
+- kOps versus EKS responsibilities, availability and costs
 
 **Module Deliverable:** Operational Kubernetes cluster on AWS.
 
-**Platform Strategy:** kOps remains the primary hands-on platform. EKS is introduced as an alternative without duplicating subsequent Kubernetes labs.
+**Platform Strategy:** kOps is the primary implementation platform. Amazon EKS is covered as an alternative through a guided demonstration.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -360,22 +374,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Kubernetes Core Resources**
 
-- Understanding Kubernetes namespaces
-- Kubernetes object structure
-- Introduction to Pods
-- Pod lifecycle and phases
-- Single-container and multi-container Pods
-- Init containers and sidecar patterns
+- Namespaces and Kubernetes object structure
+- Pods and Pod lifecycle
 - Labels, selectors and annotations
 - ReplicaSets and replica management
-- Deployments and declarative updates
-- Manual application scaling
-- Rolling updates and rollback
-- Kubernetes self-healing
 
-**Module Deliverable:** Kubernetes-managed application workloads.
+## **Application Lifecycle Management**
+
+- Deployments and declarative application management
+- Manual scaling and self-healing
+- Rolling updates and rollback
+- Workload status, logs and events
+
+**Module Deliverable:** Kubernetes-managed microservices workloads with controlled application lifecycle operations.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -383,26 +396,23 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Kubernetes Networking & Services**
 
-- Kubernetes Pod networking
-- Container Network Interface — CNI
+- Kubernetes networking model and CNI fundamentals
 - Pod-to-Pod communication
-- Introduction to Kubernetes Services
-- ClusterIP, NodePort and LoadBalancer
-- Headless services
-- EndpointSlices
+- ClusterIP, NodePort and LoadBalancer Services
 - CoreDNS and service discovery
+
+## **External Application Traffic**
+
 - Internal versus external application traffic
 - AWS load balancer integration
-- Introduction to Ingress
-- Ingress controllers
-- Introduction to Gateway API
-- GatewayClass, Gateway and HTTPRoute
-- Host-based and path-based routing
-- TLS termination and HTTPS
+- Introduction to Ingress and Gateway API
+- Host-based routing, path-based routing and TLS fundamentals
 
-**Module Deliverable:** Externally accessible microservices application with controlled traffic routing.
+**Module Deliverable:** Internally connected and externally accessible microservices application.
+
+**Coverage Note:** LoadBalancer Services are implemented practically. Gateway API routing is covered through a guided demonstration.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -410,22 +420,19 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Application Configuration**
 
-- Application configuration management
-- Introduction to ConfigMaps
-- Introduction to Kubernetes Secrets
+- Introduction to ConfigMaps and Secrets
 - Environment variables and mounted configuration files
 - Base64 encoding versus encryption
-- Kubernetes volume fundamentals
+
+## **Kubernetes Persistent Storage**
+
 - Ephemeral versus persistent storage
 - PersistentVolumes and PersistentVolumeClaims
-- StorageClasses
-- Static versus dynamic provisioning
-- Container Storage Interface — CSI
-- AWS EBS CSI Driver
-- Storage access modes and reclaim policies
-- Storage availability zone considerations
+- StorageClasses and dynamic provisioning
+- CSI fundamentals and AWS EBS CSI Driver
+- Storage access modes, reclaim policies and availability zone considerations
 
 **Module Deliverable:** Externally managed application configuration and persistent shopping cart storage.
 
@@ -435,23 +442,23 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Advanced Kubernetes Workloads**
 
-- Understanding stateless and stateful workloads
-- Introduction to StatefulSets
-- Stable network identities
-- StatefulSet volume management
-- Introduction to DaemonSets
+- Stateless versus stateful workloads
+- StatefulSets and stable network identities
+- DaemonSets and node-level workloads
 - Jobs and CronJobs
+
+## **Kubernetes Scheduling**
+
 - Kubernetes scheduling fundamentals
 - Node selectors
-- Node affinity and anti-affinity
-- Pod affinity and anti-affinity
 - Taints and tolerations
-- Dedicated workload placement
-- Topology spread constraints
+- Introduction to affinity, anti-affinity and topology spread constraints
 
-**Module Deliverable:** Controlled application placement and advanced workload management.
+**Module Deliverable:** Understanding advanced workload types and controlled application placement.
+
+**Coverage Note:** DaemonSets, CronJobs, advanced affinity and topology-based workload placement are covered through guided demonstrations.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -459,24 +466,23 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Resource Management & Autoscaling**
 
-- Understanding CPU and memory resources
-- Resource requests and limits
-- Kubernetes Quality of Service classes
-- CPU throttling and OOMKilled
-- Introduction to Metrics Server
+- CPU and memory requests and limits
+- Kubernetes QoS, CPU throttling and OOMKilled
+- Metrics Server and resource metrics
 - Horizontal Pod Autoscaler
-- Cluster Autoscaler fundamentals
-- Application load testing
-- Startup, readiness and liveness probes
-- PodDisruptionBudgets
-- Graceful termination
-- Rolling update availability parameters
-- High-availability application architecture
-- Multi-AZ workload distribution
+- Introduction to Cluster Autoscaler
 
-**Module Deliverable:** Resource-controlled, scalable and resilient application workloads.
+## **Application Reliability & Availability**
+
+- Startup, readiness and liveness probes
+- Multiple replicas and graceful termination
+- PodDisruptionBudgets and high-availability fundamentals
+
+**Module Deliverable:** Resource-controlled, scalable and health-monitored application workloads.
+
+**Coverage Note:** Cluster Autoscaler, PodDisruptionBudgets and multi-AZ workload distribution are covered through guided demonstrations.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -484,22 +490,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Helm Fundamentals**
 
 - Challenges of managing multiple Kubernetes manifests
-- Introduction to Helm
-- Helm architecture and terminology
+- Introduction to Helm and its architecture
 - Charts, releases and repositories
-- Helm chart directory structure
-- Chart.yaml and values.yaml
-- Helm templates and variables
-- Installing and upgrading releases
-- Release history and rollback
-- Helm lint and template validation
-- Environment-specific values
-- Helm production best practices
+- Chart directory structure, Chart.yaml and values.yaml
 
-**Module Deliverable:** Reusable Helm-based application deployment.
+## **Helm Release Management**
+
+- Templates, variables and environment-specific values
+- Chart validation using Helm lint and template
+- Installation, upgrade and release history
+- Rollback and Helm production best practices
+
+**Module Deliverable:** Reusable Helm-based application deployment with controlled release management.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -507,26 +512,23 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Kubernetes Access Management**
 
 - Kubernetes security fundamentals
 - Authentication, authorization and admission control
-- Role-Based Access Control — RBAC
-- Roles, ClusterRoles and bindings
-- ServiceAccounts and workload identities
-- Least-privilege access
-- SecurityContext
-- Non-root workload execution
-- Linux capabilities and privilege escalation
-- Pod Security Standards
-- Pod Security Admission
-- Kubernetes NetworkPolicies
-- Default-deny network architecture
-- Secrets encryption and access management
-- ResourceQuotas and LimitRanges
-- Introduction to admission policies
+- RBAC, Roles, ClusterRoles and bindings
+- ServiceAccounts and least-privilege access
 
-**Module Deliverable:** Security-hardened application workloads with restricted access and communication.
+## **Workload Security & Governance**
+
+- SecurityContext and container hardening
+- Pod Security Standards and Pod Security Admission
+- NetworkPolicies and default-deny communication
+- ResourceQuotas, LimitRanges and secure Secrets management
+
+**Module Deliverable:** Application workloads with restricted access, hardened container settings and controlled network communication.
+
+**Coverage Note:** Pod Security Admission and namespace resource governance are covered through guided demonstrations.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -534,26 +536,23 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Kubernetes Troubleshooting**
 
-- Kubernetes production cluster architecture
-- Cluster health and operational readiness
 - Kubernetes troubleshooting methodology
-- Application logs and Kubernetes events
-- Troubleshooting Pending Pods
-- Troubleshooting CrashLoopBackOff
-- Troubleshooting ImagePullBackOff
-- Troubleshooting OOMKilled containers
-- Service connectivity and DNS failures
-- Node readiness and resource pressure
-- Cordon, drain and uncordon
-- Kubernetes version upgrades
-- kOps cluster maintenance
-- etcd backup and recovery fundamentals
-- Application data backup and disaster recovery
-- AWS infrastructure cost optimization
+- Application logs, resource status and events
+- Troubleshooting Pending, CrashLoopBackOff and ImagePullBackOff
+- Troubleshooting OOMKilled, DNS and Service connectivity failures
 
-**Module Deliverable:** Practical Kubernetes administration and incident troubleshooting experience.
+## **Cluster Administration**
+
+- Node health, readiness and resource pressure
+- Cordon, drain and uncordon
+- Cluster maintenance and version upgrade fundamentals
+- Backup, recovery and infrastructure cost considerations
+
+**Module Deliverable:** Practical Kubernetes troubleshooting and controlled node administration experience.
+
+**Coverage Note:** Cluster upgrades, etcd backup and disaster recovery are covered through guided walkthroughs.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -561,25 +560,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Monitoring & Prometheus Fundamentals**
 
 - Introduction to monitoring and observability
-- Metrics, logs and traces
-- Infrastructure versus application monitoring
-- Introduction to Prometheus
-- Prometheus architecture
-- Targets, exporters and metric collection
-- Pull-based monitoring
-- Prometheus Operator and ServiceMonitor
-- Introduction to PromQL
-- Introduction to Grafana
-- Data sources, panels and dashboards
-- Introduction to Alertmanager
-- Alerting rules and notifications
-- SLI, SLO and SLA fundamentals
-- Monitoring production best practices
+- Understanding metrics, logs and traces
+- Prometheus architecture and metric collection
+- Targets, exporters and basic PromQL
 
-**Module Deliverable:** Operational monitoring dashboards and alerting capabilities.
+## **Grafana & Alerting**
+
+- Introduction to Grafana, data sources and dashboards
+- Kubernetes and application monitoring
+- Introduction to Alertmanager
+- Alerting rules and notification workflow
+
+**Module Deliverable:** Operational Kubernetes monitoring dashboards and basic alerting capabilities.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -587,27 +582,21 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **CI/CD Fundamentals**
 
-- Introduction to application delivery lifecycle
-- Challenges of manual deployments
-- Continuous Integration
-- Continuous Delivery
-- Continuous Deployment
-- CI/CD pipeline architecture
+- Application delivery lifecycle and manual deployment challenges
+- Continuous Integration, Continuous Delivery and Continuous Deployment
+- CI/CD pipeline architecture and execution stages
+
+## **GitHub Actions Fundamentals**
+
 - Introduction to GitHub Actions
-- Workflows, jobs, steps and actions
-- GitHub-hosted versus self-hosted runners
-- Workflow triggers and events
-- Workflow YAML structure
-- Environment variables and secrets
-- Artifacts and build caching
-- Workflow permissions
-- GitHub environments and deployment approvals
-- Introduction to AWS authentication using OIDC
-- Pipeline troubleshooting
+- Workflows, jobs, steps, actions and runners
+- Workflow triggers and YAML structure
+- Workflow secrets, permissions and artifacts
+- Application build, testing and container publishing workflow
 
-**Module Deliverable:** Functional application CI pipeline.
+**Module Deliverable:** Functional Continuous Integration pipeline for an Online Boutique microservice.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -615,27 +604,28 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **DevSecOps Fundamentals**
 
-- Introduction to DevSecOps
-- Shift-left security
-- Understanding application attack surfaces
-- Secret detection using Gitleaks
-- Static application security testing
-- Introduction to SonarQube
-- Quality profiles and quality gates
-- Software composition analysis
-- Introduction to Snyk
-- Dependency vulnerabilities and remediation
-- Container and configuration scanning using Trivy
-- Software Bill of Materials
-- Image signing and provenance concepts
-- Security gate enforcement
-- Vulnerability severity and exception management
-- Secure CI/CD credentials and permissions
-- Secure Kubernetes deployment automation
+- Introduction to DevSecOps and shift-left security
+- Understanding secrets, code, dependency and container vulnerabilities
+- Security scanning responsibilities across the CI/CD pipeline
 
-**Module Deliverable:** Security-integrated CI/CD pipeline with controlled application deployment.
+## **DevSecOps Security Tools**
+
+- Gitleaks — secret detection
+- SonarQube — code quality, static analysis and quality gates
+- Snyk — application dependency vulnerability scanning
+- Trivy — container image and configuration scanning
+
+## **Secure Delivery**
+
+- Security gate enforcement and vulnerability remediation
+- Immutable image references and Software Bill of Materials fundamentals
+- Secure deployment credentials and controlled Kubernetes deployment
+
+**Module Deliverable:** Security-integrated Continuous Integration pipeline with validated security gates.
+
+**Coverage Note:** SonarQube and Snyk use prepared environments. SBOM generation and deployment approval workflows are covered through guided demonstrations.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -647,18 +637,21 @@
 
 **Secure and Automated Microservices Application Deployment on AWS Kubernetes Using GitHub Actions and DevSecOps**
 
-## **Theory**
+## **Production-Style Application Architecture**
 
-- Understanding production deployment architecture
 - Development, staging and production environment strategies
-- Environment-specific configuration
+- Environment-specific Helm configurations
 - Infrastructure and application security requirements
-- Immutable artifact promotion
+- Immutable container image promotion
+
+## **Automated Application Delivery**
+
+- Secure Kubernetes deployment using GitHub Actions
 - Deployment approvals and release management
-- Application reliability and availability requirements
+- Application deployment validation
 - Production readiness considerations
 
-**Module Deliverable:** Complete production-style application delivery workflow.
+**Module Deliverable:** Complete automated production-style microservices application delivery workflow.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -666,39 +659,458 @@
 
 **Duration:** 2 Hours
 
-## **Theory**
+## **Production Operations & Incident Management**
 
-- Introduction to production operations
-- Incident management fundamentals
+- Introduction to production operations and incident management
 - Application health and availability validation
 - Monitoring-driven incident detection
-- Deployment failure and recovery strategies
-- Application rollback
-- Backup and disaster recovery considerations
-- Root cause analysis
-- Operational documentation and runbooks
+- Deployment failure diagnosis and recovery
+
+## **Operational Readiness**
+
+- Application rollback and recovery strategies
+- Root cause analysis and operational runbooks
 - Production readiness checklist
-- Infrastructure cost review
-- Controlled infrastructure cleanup
+- Infrastructure cost review and controlled cleanup
 
-**Module Deliverable:** Operationally validated application with documented troubleshooting and recovery procedures.
+**Module Deliverable:** Operationally validated application with documented troubleshooting, recovery and infrastructure cleanup procedures.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **5. Course Learning Progression**
+
+| Learning Phase                         | Modules        | Hours        | Focus               |
+| -------------------------------------- | -------------- | ------------ | ------------------- |
+| DevOps Foundations                     | 01–05          | 10           | Beginner            |
+| Docker Fundamentals                    | 06–07          | 4            | Beginner            |
+| Docker Advanced & Production Practices | 08–10          | 6            | Intermediate        |
+| Kubernetes Fundamentals & Provisioning | 11–12          | 4            | Beginner            |
+| Kubernetes Core Implementation         | 13–15          | 6            | Intermediate        |
+| Kubernetes Advanced Implementation     | 16–18          | 6            | Advanced            |
+| Kubernetes Security & Administration   | 19–20          | 4            | Advanced            |
+| Monitoring & Observability             | 21             | 2            | Operational         |
+| CI/CD & DevSecOps Automation           | 22–23          | 4            | Automation          |
+| Production Project & Operations        | 24–25          | 4            | Production-Oriented |
+| **Total**                              | **25 Modules** | **50 Hours** |                     |
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-# **4. Learning Progression**
+# **6. Continuous Application Implementation Roadmap**
 
-| Learning Phase                         | Modules        | Hours        |
-| -------------------------------------- | -------------- | ------------ |
-| DevOps Foundations                     | 01–05          | 10           |
-| Docker Fundamentals                    | 06–07          | 4            |
-| Docker Advanced & Production Practices | 08–10          | 6            |
-| Kubernetes Fundamentals & Provisioning | 11–12          | 4            |
-| Kubernetes Core Implementation         | 13–15          | 6            |
-| Kubernetes Advanced Implementation     | 16–18          | 6            |
-| Kubernetes Security & Administration   | 19–20          | 4            |
-| Monitoring & Observability             | 21             | 2            |
-| CI/CD & DevSecOps Automation           | 22–23          | 4            |
-| Production Project & Operations        | 24–25          | 4            |
-| **Total**                              | **25 Modules** | **50 Hours** |
+## **Common Application — Google Online Boutique**
+
+Google Online Boutique is a cloud-native microservices demonstration application that simulates an online shopping platform.
+
+**Official Repository:** [Google Online Boutique](https://github.com/GoogleCloudPlatform/microservices-demo?utm_source=chatgpt.com)
+
+The same application will be used throughout the course to understand containerization, networking, persistent storage, orchestration, security, automation and production operations.
+
+```
+┌──────────────────────────────────────────────┐
+│ PHASE 01 — DEVOPS FOUNDATIONS                 │
+│ AWS, Linux, Networking, Git, YAML and JSON    │
+│ Understanding Online Boutique Architecture   │
+└──────────────────────┬───────────────────────┘
+                       │
+                       ▼
+┌──────────────────────────────────────────────┐
+│ PHASE 02 — DOCKER ENGINEERING                 │
+│ Containers, Dockerfiles and Docker Hub       │
+│ Networking, Storage, Compose and Security    │
+└──────────────────────┬───────────────────────┘
+                       │
+                       ▼
+┌──────────────────────────────────────────────┐
+│ PHASE 03 — KUBERNETES ENGINEERING             │
+│ kOps Cluster, Workloads and Services          │
+│ Configuration, Storage and Scheduling        │
+│ Autoscaling, Helm and Security               │
+└──────────────────────┬───────────────────────┘
+                       │
+                       ▼
+┌──────────────────────────────────────────────┐
+│ PHASE 04 — MONITORING & OBSERVABILITY         │
+│ Prometheus, Grafana and Alertmanager          │
+└──────────────────────┬───────────────────────┘
+                       │
+                       ▼
+┌──────────────────────────────────────────────┐
+│ PHASE 05 — DEVSECOPS AUTOMATION               │
+│ GitHub Actions, Gitleaks, SonarQube            │
+│ Snyk, Trivy and Security Gates                │
+└──────────────────────┬───────────────────────┘
+                       │
+                       ▼
+┌──────────────────────────────────────────────┐
+│ PHASE 06 — PRODUCTION-STYLE IMPLEMENTATION    │
+│ Automated Deployment and Release Management   │
+│ Monitoring, Troubleshooting and Recovery      │
+└──────────────────────────────────────────────┘
+```
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **7. End-to-End Project Architecture**
+
+## **Secure Microservices Application Delivery on AWS**
+
+```
+                 Developer / DevOps Engineer
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ GitHub          │
+                    │ Application Repo│
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ GitHub Actions  │
+                    │ CI/CD Pipeline  │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ Gitleaks        │
+                    │ Secret Detection│
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ Application     │
+                    │ Build & Test    │
+                    └────────┬────────┘
+                             │
+                             ▼
+              ┌──────────────────────────────┐
+              │ SonarQube — Code Analysis    │
+              │ Snyk — Dependency Scanning   │
+              └──────────────┬───────────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ Docker Image    │
+                    │ Build           │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ Trivy           │
+                    │ Image Scanning  │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ Docker Hub      │
+                    │ Image Registry  │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ Deployment      │
+                    │ Approval        │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │ Helm Deployment │
+                    └────────┬────────┘
+                             │
+                             ▼
+┌─────────────────────────────────────────────────┐
+│                   AWS CLOUD                     │
+│                                                 │
+│  ┌───────────────────────────────────────────┐  │
+│  │        Kubernetes Cluster — kOps          │  │
+│  │                                           │  │
+│  │  ┌─────────────────────────────────────┐  │  │
+│  │  │ Online Boutique Microservices       │  │  │
+│  │  │ Deployments, Services and Redis     │  │  │
+│  │  │ ConfigMaps, Secrets and PVCs        │  │  │
+│  │  └─────────────────────────────────────┘  │  │
+│  │                                           │  │
+│  │  RBAC │ NetworkPolicies │ SecurityContext │  │
+│  │  HPA  │ Health Probes   │ Resource Limits │  │
+│  │                                           │  │
+│  │  Prometheus │ Grafana │ Alertmanager      │  │
+│  └───────────────────────────────────────────┘  │
+│                       ▲                         │
+│                       │                         │
+│              AWS Load Balancer                  │
+└───────────────────────▲─────────────────────────┘
+                        │
+                        │
+                    End Users
+```
+
+**Architecture Note:** This represents the target training architecture. Individual components will be introduced and implemented progressively throughout the course.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **8. Technology Stack**
+
+| Category                                | Technologies           |
+| --------------------------------------- | ---------------------- |
+| Cloud Computing                         | AWS                    |
+| Operating System                        | Ubuntu Linux           |
+| Version Control                         | Git                    |
+| Source Code Management                  | GitHub                 |
+| Configuration Formats                   | YAML, JSON             |
+| Containerization                        | Docker                 |
+| Container Registry                      | Docker Hub             |
+| Multi-Container Management              | Docker Compose         |
+| Container Orchestration                 | Kubernetes             |
+| Kubernetes Provisioning                 | kOps                   |
+| Managed Kubernetes                      | Amazon EKS             |
+| Kubernetes Storage                      | AWS EBS CSI            |
+| Package Management                      | Helm                   |
+| CI/CD Automation                        | GitHub Actions         |
+| Secret Detection                        | Gitleaks               |
+| Code Quality & Static Analysis          | SonarQube              |
+| Dependency Security                     | Snyk                   |
+| Container & Configuration Security      | Trivy                  |
+| Infrastructure & Application Monitoring | Prometheus             |
+| Monitoring Visualization                | Grafana                |
+| Alert Management                        | Alertmanager           |
+| Microservices Application               | Google Online Boutique |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **9. Production Best Practices Covered**
+
+| Category               | Production Practices                                                    |
+| ---------------------- | ----------------------------------------------------------------------- |
+| Source Code Management | Version control, branching, pull requests and repository protection     |
+| Secret Management      | Secret detection, restricted access and secure credential handling      |
+| Container Images       | Multi-stage builds, minimal images and non-root execution               |
+| Image Management       | Versioned tags, immutable digests and approved container images         |
+| Container Security     | Vulnerability scanning and remediation                                  |
+| Infrastructure         | AWS networking, IAM, controlled cluster provisioning and cost awareness |
+| Kubernetes Workloads   | Declarative deployments, replicas and self-healing                      |
+| Networking             | Service discovery, controlled external access and network isolation     |
+| Configuration          | Externalized configuration and secure Secrets management                |
+| Persistent Storage     | Dynamic provisioning and persistent application data                    |
+| Resource Management    | CPU and memory requests and limits                                      |
+| Scalability            | Horizontal Pod Autoscaling                                              |
+| Reliability            | Health probes, graceful termination and disruption budgets              |
+| Kubernetes Security    | RBAC, ServiceAccounts, SecurityContext and NetworkPolicies              |
+| Governance             | Pod Security Admission, ResourceQuotas and LimitRanges                  |
+| Release Management     | Helm releases, environment-specific values and rollback                 |
+| CI/CD                  | Automated builds, testing, image publishing and deployments             |
+| DevSecOps              | Shift-left security, vulnerability scanning and security gates          |
+| Observability          | Metrics, dashboards and alerting                                        |
+| Production Operations  | Troubleshooting, incident response and controlled maintenance           |
+| Recovery               | Application rollback and backup considerations                          |
+| Documentation          | Operational runbooks and infrastructure handover                        |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **10. Security Tools & Responsibilities**
+
+| Tool           | Primary Responsibility                        | Learning Module | Integration Module |
+| -------------- | --------------------------------------------- | --------------- | ------------------ |
+| Gitleaks       | Detecting exposed secrets in source code      | 04              | 23                 |
+| Trivy          | Container image and configuration scanning    | 10              | 23                 |
+| SonarQube      | Code quality and static code analysis         | 23              | 23                 |
+| Snyk           | Application dependency vulnerability scanning | 23              | 23                 |
+| GitHub Actions | CI/CD workflow automation                     | 22              | 23–24              |
+| Prometheus     | Metric collection and alerting rules          | 21              | 25                 |
+| Grafana        | Monitoring dashboards and visualization       | 21              | 25                 |
+| Alertmanager   | Alert grouping, routing and notifications     | 21              | 25                 |
+
+Each tool will be introduced with its purpose, essential terminology and basic operating workflow before integration into the project.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **11. Standard Two-Hour Training Structure**
+
+| Activity                                         | Duration        |
+| ------------------------------------------------ | --------------- |
+| Previous Module Recap                            | 5 Minutes       |
+| Fundamentals & Essential Theory                  | 25 Minutes      |
+| Architecture & Implementation Walkthrough        | 15 Minutes      |
+| Practical Implementation & Guided Demonstrations | 60 Minutes      |
+| Verification & Troubleshooting                   | 10 Minutes      |
+| Production Best Practices & Key Takeaways        | 5 Minutes       |
+| **Total**                                        | **120 Minutes** |
+
+## **Training Methodology**
+
+- Fundamentals before advanced implementation
+- Architecture before configuration
+- Manual implementation before automation
+- Simple commands before complex operations
+- Security and reliability throughout implementation
+- Verification after every major activity
+- Troubleshooting using practical scenarios
+- Continuous application implementation without unnecessary repetition
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **12. Course Learning Outcomes**
+
+Upon completing the course, participants will be able to:
+
+## **AWS, Linux & DevOps Foundations**
+
+- Provision and access AWS-based Linux infrastructure.
+- Perform essential Linux administration and troubleshooting.
+- Understand application networking and diagnose connectivity issues.
+- Manage application source code using Git and GitHub.
+- Read, create and validate YAML and JSON configurations.
+- Understand monolithic and microservices application architectures.
+
+## **Docker Engineering**
+
+- Understand Docker architecture and container lifecycle.
+- Build and manage custom Docker images.
+- Publish and retrieve images using Docker Hub.
+- Implement container networking and persistent storage.
+- Deploy multi-container applications using Docker Compose.
+- Optimize, harden and scan container images.
+- Troubleshoot common container failures.
+
+## **Kubernetes Engineering**
+
+- Understand Kubernetes architecture and cluster components.
+- Provision Kubernetes infrastructure on AWS using kOps.
+- Understand Amazon EKS as an alternative Kubernetes platform.
+- Deploy and manage microservices workloads.
+- Configure Services, application networking and external access.
+- Manage application configurations, Secrets and persistent storage.
+- Implement advanced workloads and scheduling policies.
+- Configure resource management, health probes and autoscaling.
+- Manage application releases using Helm.
+- Implement Kubernetes security and access controls.
+- Troubleshoot common application and cluster-level failures.
+
+## **Monitoring & Observability**
+
+- Deploy Prometheus, Grafana and Alertmanager.
+- Monitor Kubernetes infrastructure and application workloads.
+- Execute basic PromQL queries.
+- Interpret operational dashboards and resource metrics.
+- Understand alerting and incident detection workflows.
+
+## **DevSecOps & Automation**
+
+- Create and execute GitHub Actions workflows.
+- Automate application builds, testing and container publishing.
+- Perform secret, code, dependency and container security scanning.
+- Integrate security tools into CI/CD workflows.
+- Implement security gates and controlled deployment automation.
+- Deploy applications using Helm-based CI/CD pipelines.
+
+## **Production Operations**
+
+- Implement production-style microservices deployment workflows.
+- Manage environment-specific application configurations.
+- Validate application scalability, security and availability.
+- Diagnose application failures using monitoring and Kubernetes tools.
+- Perform controlled application rollback and recovery.
+- Prepare operational documentation and readiness checklists.
+- Perform controlled AWS infrastructure cleanup.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **13. Training Implementation Guidelines**
+
+| Area                    | Implementation Strategy                                                       |
+| ----------------------- | ----------------------------------------------------------------------------- |
+| Application Source Code | Use a pinned and tested Online Boutique release                               |
+| Application Builds      | Build selected microservices and reuse approved images for remaining services |
+| Docker Compose          | Use a tested starter configuration                                            |
+| Kubernetes Cluster      | Reuse the same kOps cluster throughout the Kubernetes modules                 |
+| Amazon EKS              | Guided alternative platform demonstration                                     |
+| Kubernetes Networking   | Use a compatible CNI supporting NetworkPolicies                               |
+| Gateway API             | Use a preconfigured compatible controller for demonstration                   |
+| AWS Storage             | Prepare EBS CSI integration and IAM permissions                               |
+| Autoscaling             | Prepare Metrics Server before implementation                                  |
+| Helm                    | Use a starter application chart                                               |
+| SonarQube               | Use a preconfigured operational server                                        |
+| Snyk                    | Prepare account authentication and supported dependency scanning              |
+| GitHub Actions          | Provide starter workflows and secure cluster connectivity                     |
+| Cluster Upgrades        | Guided demonstration                                                          |
+| Disaster Recovery       | Fundamentals and guided walkthrough                                           |
+| Environment Isolation   | Simulate development, staging and production using namespaces                 |
+| Project Implementation  | Incremental implementation throughout the course                              |
+| Cleanup                 | Preserve shared resources until the final module                              |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **14. Course Deliverables**
+
+| Deliverable                      | Details                |
+| -------------------------------- | ---------------------- |
+| Total Training Duration          | 50 Hours               |
+| Total Training Sessions          | 25                     |
+| Technology-Specific Modules      | 25                     |
+| DevOps Foundation Training       | 10 Hours               |
+| Docker Engineering Training      | 10 Hours               |
+| Kubernetes Engineering Training  | 20 Hours               |
+| Monitoring & Observability       | 2 Hours                |
+| CI/CD & DevSecOps                | 4 Hours                |
+| Production Project & Operations  | 4 Hours                |
+| Common Microservices Application | Google Online Boutique |
+| End-to-End Integrated Project    | 1                      |
+| Primary Kubernetes Platform      | kOps                   |
+| Alternative Kubernetes Platform  | Amazon EKS             |
+| Training Documentation           | GitHub README.md       |
+| Troubleshooting                  | Integrated Throughout  |
+| Production Best Practices        | Integrated Throughout  |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **15. Official Documentation**
+
+| Technology      | Official Documentation                                                                                                |
+| --------------- | --------------------------------------------------------------------------------------------------------------------- |
+| AWS             | [AWS Documentation](https://docs.aws.amazon.com/?utm_source=chatgpt.com)                                              |
+| Ubuntu          | [Ubuntu Server Documentation](https://documentation.ubuntu.com/server/?utm_source=chatgpt.com)                        |
+| Git             | [Git Documentation](https://git-scm.com/doc?utm_source=chatgpt.com)                                                   |
+| GitHub          | [GitHub Documentation](https://docs.github.com/?utm_source=chatgpt.com)                                               |
+| YAML            | [YAML Specification](https://yaml.org/?utm_source=chatgpt.com)                                                        |
+| JSON            | [JSON Documentation](https://www.json.org/?utm_source=chatgpt.com)                                                    |
+| Docker          | [Docker Documentation](https://docs.docker.com/?utm_source=chatgpt.com)                                               |
+| Docker Hub      | [Docker Hub Documentation](https://docs.docker.com/docker-hub/?utm_source=chatgpt.com)                                |
+| Kubernetes      | [Kubernetes Documentation](https://kubernetes.io/docs/?utm_source=chatgpt.com)                                        |
+| kOps            | [kOps Documentation](https://kops.sigs.k8s.io/?utm_source=chatgpt.com)                                                |
+| Amazon EKS      | [Amazon EKS Documentation](https://docs.aws.amazon.com/eks/?utm_source=chatgpt.com)                                   |
+| Gateway API     | [Kubernetes Gateway API Documentation](https://gateway-api.sigs.k8s.io/?utm_source=chatgpt.com)                       |
+| Helm            | [Helm Documentation](https://helm.sh/docs/?utm_source=chatgpt.com)                                                    |
+| GitHub Actions  | [GitHub Actions Documentation](https://docs.github.com/en/actions?utm_source=chatgpt.com)                             |
+| Gitleaks        | [Gitleaks Official Repository](https://github.com/gitleaks/gitleaks?utm_source=chatgpt.com)                           |
+| SonarQube       | [SonarQube Documentation](https://docs.sonarsource.com/?utm_source=chatgpt.com)                                       |
+| Snyk            | [Snyk Documentation](https://docs.snyk.io/?utm_source=chatgpt.com)                                                    |
+| Trivy           | [Trivy Documentation](https://trivy.dev/docs/?utm_source=chatgpt.com)                                                 |
+| Prometheus      | [Prometheus Documentation](https://prometheus.io/docs/?utm_source=chatgpt.com)                                        |
+| Grafana         | [Grafana Documentation](https://grafana.com/docs/?utm_source=chatgpt.com)                                             |
+| Alertmanager    | [Alertmanager Documentation](https://prometheus.io/docs/alerting/latest/alertmanager/?utm_source=chatgpt.com)         |
+| Online Boutique | [Google Online Boutique Repository](https://github.com/GoogleCloudPlatform/microservices-demo?utm_source=chatgpt.com) |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **16. Course Scope & Training Considerations**
+
+- Every module starts with fundamental concepts before progressing towards implementation.
+- All 25 modules retain their two-hour duration.
+- The same microservices application is used throughout the course.
+- Complex operations are covered through guided demonstrations where necessary.
+- Advanced cluster upgrades, full disaster recovery and multi-cluster enterprise architecture are outside the detailed implementation scope of this 50-hour course.
+- Development, staging and production namespaces simulate environment separation. Actual enterprise environments may require separate clusters and AWS accounts.
+- Google Online Boutique is a demonstration application used to teach production-grade engineering practices.
+- Infrastructure preparation, application compatibility and practical execution times must be validated before course delivery.
+
+**Curriculum Note:** This version excludes individual lab titles, lab IDs and lab counts while retaining practical implementation as part of the 50-hour training methodology. Detailed practical documentation can be maintained separately from this course syllabus.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# **VYOMANANT ACADEMY**
+
+## **Docker & Kubernetes Engineering with DevSecOps on AWS**
+
+**From Fundamentals to Production-Grade Implementation**
+
+**50 Hours | 25 Modules | One Continuous Microservices Project**
+
+**Understand → Build → Deploy → Secure → Automate → Monitor → Troubleshoot → Recover**
